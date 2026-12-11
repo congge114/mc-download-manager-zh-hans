@@ -12,7 +12,7 @@ struct SettingsView: View {
         TabView(selection: $tab) {
             GeneralSettings().tabItem { Label("General", systemImage: "gear") }.tag(0)
             FileTypesSettings().tabItem { Label("File Types", systemImage: "doc.badge.gearshape") }.tag(1)
-            Text("Safari 扩展继续连接正式版。要用中文版下载，请复制链接后粘贴到主窗口。").padding(24).tabItem { Label("Browser Extensions", systemImage: "puzzlepiece.extension") }.tag(2)
+            Text("独立中文版不注册浏览器扩展，也不依赖英文原版。可在 Safari 收藏栏配置「下载 YouTube」书签一键转交视频，或复制链接粘贴到主窗口。").padding(24).tabItem { Label("Browser Extensions", systemImage: "puzzlepiece.extension") }.tag(2)
             VideoSettings().tabItem { Label("Video", systemImage: "film") }.tag(3)
         }
         .frame(width: 600, height: 520)

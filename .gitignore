@@ -8,4 +8,10 @@ cookies.txt
 *.srt
 *.mp4
 *.mkv
+*.webm
+*.mov
+*.wav
+*.aiff
+*.字幕状态.txt
+downloads.json
 .env
